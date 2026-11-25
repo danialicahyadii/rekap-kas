@@ -1,0 +1,15 @@
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+./frontend
+
+# Hasil build (jangan di-commit)
+*.exe
+
+# Konfigurasi lokal berisi password (gunakan config.example.bat)
+config.bat
+
+# Backup database
+backup-*.sql
