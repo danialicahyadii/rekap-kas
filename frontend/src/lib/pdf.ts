@@ -84,6 +84,8 @@ export function downloadReportPdf(report: Report, transactions: Transaction[]) {
 
   autoTable(doc, {
     startY: currentY,
+    // Baris TOTAL hanya dicetak di halaman terakhir, bukan di setiap halaman.
+    showFoot: "lastPage",
     head: [
       [
         "No",
